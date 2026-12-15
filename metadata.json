@@ -1,0 +1,6 @@
+{
+  "name": "My Personal Agent",
+  "description": "Multi-provider autonomous Android AI agent by Reza Zendedel with real tool execution, WebView research, SAF file management, verification engine, and 8-language RTL/LTR support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My Personal Agent</string>
+    <string name="accessibility_service_label">My Personal Agent • Screen Control</string>
+    <string name="accessibility_service_description">Optional screen interaction helper for Agent Screen mode. Allows reading non-password UI elements and moving the AI Agent cursor to tap, scroll, or type on your command. Password fields are always masked and never sent.</string>
+</resources>
